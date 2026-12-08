@@ -1,21 +1,25 @@
-# Machine Learning Project
+# Video Game Sales Prediction
 
 ## About
-This is my Machine Learning project.
-
-## Project Files
-- `song2.ipynb` - Jupyter Notebook containing the project code.
-- `song.csv` - Dataset used for the project.
-
-## Tools and Technologies
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Machine Learning
+This is a Machine Learning project based on Video Game Sales data.
 
 ## Dataset
-This project uses a CSV dataset for data analysis and machine learning.
+The project uses the `vgsales.csv` dataset.
+
+## Project Files
+- `Video_Game_Sales_Prediction.ipynb` – Jupyter Notebook containing the project code.
+- `vgsales.csv` – Dataset used for the project.
+
+## Libraries Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Project Objective
+To analyze video game sales data and build machine learning models for sales prediction.
 
 ## Author
-Mehebub
+Md Mehebub Zzaman
